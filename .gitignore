@@ -135,5 +135,18 @@ custom_agent/*.log
 
 # Personal Config & Secrets
 .env
+.env.*
+*.env
+!.env.example
 user_data/config.json
 user_data/config_*.json
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.json
+secrets.yml
+secrets.yaml
+credentials.json
+*.secret
+*.secrets
